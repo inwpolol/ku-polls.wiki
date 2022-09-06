@@ -24,8 +24,8 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 4. Implement the view for home page and start of question detail page (Tutorial part 3)
 5. Implement a web form for question detail page, and back-end to handle the form submission and record a vote (Tutorial part 4)
 6. Write Unit Tests (Tutorial part 5)
-    * test that question is not displayed before starting date (pub_date)
-    * test that question is displayed after the pub_date
+    * test that question is not displayed before starting date (`pub_date`)
+    * test that question is displayed after the `pub_date`
     * test that index page displays correctly even if no poll questions available
     * test that "votes" are counted correctly - this is not in the tutorial
 7. Add CSS styling (Tutorial part 6)
