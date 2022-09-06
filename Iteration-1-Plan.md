@@ -44,3 +44,5 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 8. All code committed to Github on `iteration1` branch and merged into `master`.
 
 ## **Retrospective Summary**
+
+Application doesn't so good. It just following [Django Tutorial](https://docs.djangoproject.com/en/4.1/intro/tutorial01/) that start by how to create a project, setup database, create models, activate models, play with the API, know Django admin basically, automated testing, improve code, some html and css style until occur the small web application that can displays poll questions and make user can engaged the application by select poll questions and voting by themselves.
