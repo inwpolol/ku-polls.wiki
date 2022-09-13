@@ -1,6 +1,6 @@
 ## **Goal**
 
-Improve web application "KU POLLS" has more features.
+Improve web application "KU POLLS" has more features. Make app more easy, clean and correctly.
  
 ## **New Features**
 
