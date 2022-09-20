@@ -13,7 +13,7 @@ Improve web application "KU POLLS" has more features. And make app more easy to 
 
 ## **Tasks**
 
-All tasks should be recorded on [Project Board for Iteration 2](https://github.com/users/inwpolol/projects/2/views/3?layout=board)
+All tasks should be recorded on [Project Board for Iteration 2](https://github.com/users/inwpolol/projects/2/views/3?filterQuery=iteration%3A2)
 
 1. Create a task board on Github for this iteration, and enter tasks.
 2. Add `end_date` attribute that is the ending date for voting in the Question class.
