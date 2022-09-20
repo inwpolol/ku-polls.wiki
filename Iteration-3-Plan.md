@@ -1,6 +1,6 @@
 ## **Goal**
 
-Add authentication in application to make user can login and logout for vote the poll questions. By only user that already login can vote and visiter can only view the polls.
+Add authentication in application to make user can login and logout for vote the poll questions. By only user that already login can vote and visiter can only view the poll.
  
 ## **New Features**
 
