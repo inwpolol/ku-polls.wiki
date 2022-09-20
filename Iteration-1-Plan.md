@@ -13,7 +13,7 @@ A working web app that displays poll questions, allows a visitor to select a pol
 
 ## **Tasks**
 
-All tasks should be recorded on [Project Board for Iteration 1](https://github.com/users/inwpolol/projects/2/views/1).
+All tasks should be recorded on [Project Board for Iteration 1](https://github.com/users/inwpolol/projects/2/views/1?filterQuery=iteration%3A1).
 
 1. Create a task board on Github for this iteration, and enter tasks.
 2. Create a polls application with `Question` and `Choice` model classes (Tutorial part 2).
