@@ -9,6 +9,6 @@ All tasks should be recorded on [Project Board for Iteration 4](https://github.c
 1. Create an Iteration 4 Plan in wiki page.
 2. Add Iteration 4 tasks to Project and to an “Iteration 4” task board.
     * Also convert tasks to “Issues” so they appear in repo on Github.
-3. Create data fixtures for the users and polls data.
-4. Code cleanup.
+3. Create data fixtures for the users and polls data. so can recreate the database and polls using any database.
+4. Cleanup code by flake8.
 
