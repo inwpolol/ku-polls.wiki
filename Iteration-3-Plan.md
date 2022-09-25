@@ -15,8 +15,8 @@ Add authentication in application to make user can login and logout for vote the
 All tasks should be recorded on [Project Board for Iteration 3](https://github.com/users/inwpolol/projects/2/views/5?filterQuery=iteration%3A3+&layout=board)
 
 1. Create an Iteration 3 Plan in wiki page.
-2. Add Iteration 3 tasks to your Project. Create an “Iteration 3” task board with these tasks. 
-    * Also convert task to “Issues” so they appear in your repo on Github.
+2. Add Iteration 3 tasks to Project. Create an “Iteration 3” task board with these tasks. 
+    * Also convert task to “Issues” so they appear in repo on Github.
 3. Write unit tests to verify the new requirements.
 4. Add at least 2 demo users in `README.md`.
     * Add the username and password for these users.
