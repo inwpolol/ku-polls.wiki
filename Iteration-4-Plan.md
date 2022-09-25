@@ -3,6 +3,7 @@
  
 ## **New Features**
 
+Visitor can install and run application by themself by following instructions at [README.md](https://github.com/inwpolol/ku-polls#readme)
 
 
 ## **Tasks**
